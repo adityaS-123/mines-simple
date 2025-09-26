@@ -21,6 +21,9 @@ export default function BettingPanel({
   onMineCountChange,
   currentTheme = 'badass'
 }: BettingPanelProps) {
+  // TODO: Implement theme-based styling
+  console.log('Current theme:', currentTheme);
+  
   const canCashOut = gameState.gameStatus === 'playing' && gameState.revealedCount > 0;
   const canStartGame = gameState.gameStatus === 'idle' && gameState.currentBet <= gameState.balance;
 

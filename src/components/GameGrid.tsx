@@ -58,7 +58,7 @@ export default function GameGrid({ grid, onCellClick, gameStatus }: GameGridProp
   };
 
   const getCellClassName = (cell: Cell) => {
-    let baseClasses = "relative w-20 h-20 border-2 rounded-xl flex items-center justify-center cursor-pointer transition-all duration-300 overflow-hidden font-black ";
+    const baseClasses = "relative w-20 h-20 border-2 rounded-xl flex items-center justify-center cursor-pointer transition-all duration-300 overflow-hidden font-black ";
     
     if (cell.isRevealed) {
       if (cell.isMine) {

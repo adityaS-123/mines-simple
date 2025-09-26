@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { TrendingUp, TrendingDown, Target, Clock } from 'lucide-react';
+import { TrendingUp, TrendingDown, Target } from 'lucide-react';
 
 interface GameStatsProps {
   balance: number;
@@ -20,6 +20,9 @@ export default function GameStats({
   bestMultiplier,
   currentTheme = 'badass'
 }: GameStatsProps) {
+  // TODO: Implement theme-based styling
+  console.log('Current theme:', currentTheme);
+  
   return (
     <div className="bg-black/80 backdrop-blur-sm rounded-2xl p-6 border border-red-900/50 shadow-lg shadow-red-900/20">
       <h3 className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-red-400 mb-6 flex items-center gap-3">

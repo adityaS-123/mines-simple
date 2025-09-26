@@ -2,7 +2,7 @@
 
 import { useState, useCallback, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { Bomb, Gem, Play, RotateCcw, Settings } from 'lucide-react';
+import { Bomb, Gem, RotateCcw } from 'lucide-react';
 import GameGrid from './GameGrid';
 import BettingPanel from './BettingPanel';
 import GameStats from './GameStats';
@@ -104,7 +104,6 @@ export default function MinesGame() {
     if (revealedCount === 0) return 1.0;
     
     const totalCells = GRID_SIZE;
-    const safeCells = totalCells - mineCount;
     
     // Formula similar to Stake.com mines game
     const baseMultiplier = Math.pow((totalCells / (totalCells - mineCount)), revealedCount);
@@ -296,7 +295,7 @@ export default function MinesGame() {
                 animate={{ opacity: 1, scale: 1 }}
                 className="text-4xl font-black text-red-500 mb-6 neon-text tracking-widest glitch"
               >
-                � DEATH! YOU'RE ELIMINATED! 💀
+                � DEATH! YOU&apos;RE ELIMINATED! 💀
               </motion.div>
             )}
 
